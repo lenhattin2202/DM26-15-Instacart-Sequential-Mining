@@ -2,3 +2,4 @@
 *.zip
 *.parquet
 .ipynb_checkpoints/
+kaggle.json
