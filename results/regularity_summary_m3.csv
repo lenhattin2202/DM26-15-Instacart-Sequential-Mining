@@ -1,0 +1,4 @@
+regularity_group,sku_count,total_volume,avg_one_time_ratio,median_cycle_days,median_cv_days,sku_share_%,volume_share_%
+1. Mua một lần (One-time),23825,141219,79.63213599160545,30.0,0.6693789,68.2,11.04
+2. Mua đều đặn (Regular),1738,33418,50.02612773302647,25.0,0.53444254,4.98,2.61
+3. Mua thất thường (Irregular),9370,1104854,55.623490928495194,21.0,0.9921669,26.82,86.35

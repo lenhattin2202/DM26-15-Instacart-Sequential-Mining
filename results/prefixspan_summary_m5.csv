@@ -1,0 +1,5 @@
+minsup_%,min_users,total_patterns (len>=1),seq_patterns (len>=2),long_patterns (len>=3),cross_aisle_patterns (len>=2),max_length,avg_length (len>=2)
+10%,1000,58,48,34,36,6,3.42
+5%,500,266,237,201,212,9,4.5
+3%,300,846,796,702,752,12,5.42
+2%,200,2025,1966,1789,1899,14,6.16
